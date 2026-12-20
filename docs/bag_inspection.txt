@@ -1,0 +1,35 @@
+=== ROS 2 BAG INFO ===
+
+Files:             exp07_long_corridor_ros2.db3
+Bag size:          3.6 GiB
+Storage id:        sqlite3
+ROS Distro:        rosbags
+Duration:          132.258302377s
+Start:             Mar  4 2022 17:30:02.038627000 (1646404202.038627000)
+End:               Mar  4 2022 17:32:14.296929377 (1646404334.296929377)
+Messages:          54079
+Topic information: Topic: /alphasense/imu | Type: sensor_msgs/msg/Imu | Count: 52757 | Serialization Format: cdr
+                   Topic: /hesai/pandar | Type: sensor_msgs/msg/PointCloud2 | Count: 1322 | Serialization Format: cdr
+Service:           0
+Service information: 
+
+=== FIRST /hesai/pandar MESSAGE INSPECTION ===
+Topics:
+  /alphasense/imu | type=sensor_msgs/msg/Imu | count=52757 | ext=ConnectionExtRosbag2(serialization_format='cdr', offered_qos_profiles=[])
+  /hesai/pandar | type=sensor_msgs/msg/PointCloud2 | count=1322 | ext=ConnectionExtRosbag2(serialization_format='cdr', offered_qos_profiles=[])
+First frame header.frame_id: 'PandarXT-32'
+First frame header.stamp:    1646404202.038627000 (1646404202.038627148 s)
+First frame bag t_ns:        1646404202.038627148 s (bag - header = 0.000 ms)
+Dimensions: width=60179, height=1, point_step=48, row_step=2888592, is_dense=True, is_bigendian=False
+Fields:
+  name='x', offset=0, datatype=7, count=1
+  name='y', offset=4, datatype=7, count=1
+  name='z', offset=8, datatype=7, count=1
+  name='intensity', offset=16, datatype=7, count=1
+  name='timestamp', offset=24, datatype=8, count=1
+  name='ring', offset=32, datatype=4, count=1
+Total /hesai/pandar scans: 1322
+Header stamp range: 1646404202.038627 -> 1646404334.122805 s (duration: 132.084 s)
+Inter-frame dt (ms): min=97.28, median=100.00, max=101.57
+Mean scan rate: 10.001 Hz
+Negative/zero dt count: 0
