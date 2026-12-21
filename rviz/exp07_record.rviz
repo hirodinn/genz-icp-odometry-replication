@@ -1,0 +1,190 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Point Clouds1
+        - /Trajectories1
+      Splitter Ratio: 0.5
+  - Class: rviz_common/Views
+    Expanded:
+      - /Current View1
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Color: 60; 60; 60
+      Enabled: true
+      Line Style:
+        Line Width: 0.03
+        Value: Lines
+      Name: Grid
+      Plane Cell Count: 100
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Class: rviz_default_plugins/Axes
+      Enabled: true
+      Length: 2.0
+      Name: odom_axes
+      Radius: 0.1
+      Reference Frame: odom
+      Value: true
+    - Class: rviz_common/Group
+      Name: Point Clouds
+      Enabled: true
+      Displays:
+        - Alpha: 0.9
+          Class: rviz_default_plugins/PointCloud2
+          Color: 160; 160; 160
+          Color Transformer: FlatColor
+          Decay Time: 0
+          Enabled: true
+          Name: local_map
+          Position Transformer: XYZ
+          Size (Pixels): 2
+          Size (m): 0.06
+          Style: Points
+          Topic:
+            Depth: 5
+            Durability Policy: Volatile
+            History Policy: Keep Last
+            Reliability Policy: Best Effort
+            Value: /genz/local_map
+          Use Fixed Frame: true
+          Value: true
+        - Alpha: 1.0
+          Class: rviz_default_plugins/PointCloud2
+          Color: 0; 150; 255
+          Color Transformer: FlatColor
+          Decay Time: 0
+          Enabled: true
+          Name: planar_points
+          Position Transformer: XYZ
+          Size (Pixels): 3
+          Style: Points
+          Topic:
+            Depth: 5
+            Durability Policy: Volatile
+            History Policy: Keep Last
+            Reliability Policy: Best Effort
+            Value: /genz/planar_points
+          Use Fixed Frame: true
+          Value: true
+        - Alpha: 1.0
+          Class: rviz_default_plugins/PointCloud2
+          Color: 255; 70; 140
+          Color Transformer: FlatColor
+          Decay Time: 0
+          Enabled: true
+          Name: non_planar_points
+          Position Transformer: XYZ
+          Size (Pixels): 3
+          Style: Points
+          Topic:
+            Depth: 5
+            Durability Policy: Volatile
+            History Policy: Keep Last
+            Reliability Policy: Best Effort
+            Value: /genz/non_planar_points
+          Use Fixed Frame: true
+          Value: true
+    - Class: rviz_common/Group
+      Name: Trajectories
+      Enabled: true
+      Displays:
+        - Alpha: 1.0
+          Class: rviz_default_plugins/Path
+          Color: 0; 255; 240
+          Enabled: true
+          Line Style: Billboards
+          Line Width: 0.25
+          Name: estimated_path
+          Pose Style: None
+          Topic:
+            Depth: 5
+            Durability Policy: Volatile
+            History Policy: Keep Last
+            Reliability Policy: Best Effort
+            Value: /genz/trajectory
+          Value: true
+        - Alpha: 1.0
+          Class: rviz_default_plugins/Path
+          Color: 255; 100; 0
+          Enabled: true
+          Line Style: Billboards
+          Line Width: 0.22
+          Name: gt_path_sparse
+          Pose Style: None
+          Topic:
+            Depth: 1
+            Durability Policy: Transient Local
+            History Policy: Keep Last
+            Reliability Policy: Reliable
+            Value: /gt/path
+          Value: true
+        - Class: rviz_default_plugins/MarkerArray
+          Enabled: true
+          Name: gt_prism_markers
+          Topic:
+            Depth: 1
+            Durability Policy: Transient Local
+            History Policy: Keep Last
+            Reliability Policy: Reliable
+            Value: /gt/markers
+          Value: true
+        - Class: rviz_default_plugins/Odometry
+          Enabled: true
+          Keep: 1
+          Name: current_odometry
+          Shape:
+            Axes Length: 2.0
+            Axes Radius: 0.15
+            Value: Axes
+          Topic:
+            Depth: 5
+            Durability Policy: Volatile
+            History Policy: Keep Last
+            Reliability Policy: Best Effort
+            Value: /genz/odometry
+          Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 15; 15; 20
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 145.0
+      Focal Point:
+        X: 2.0
+        Y: -52.0
+        Z: -0.5
+      Name: Current View
+      Pitch: 0.95
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz_default_plugins)
+      Yaw: 0.25
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: true
+  Height: 1015
+  Hide Left Dock: true
+  Hide Right Dock: true
+  Width: 1170
+  X: 735
+  Y: 20
+
