@@ -1,0 +1,16 @@
+lidar_msgs_seen: 690
+odom_msgs_saved: 1322
+approx_dropped: 0
+wall_duration_s: 132.080
+latency_samples: 690
+latency_mean_ms: 23.174
+latency_median_ms: 14.621
+latency_p95_ms: 57.186
+latency_max_ms: 90.971
+latency_min_ms: 1.186
+cpu_mean_pct: 194.81
+cpu_max_pct: 559.70
+cpu_samples: 582
+rss_mean_mb: 80.87
+rss_max_mb: 96.71
+rss_samples: 583

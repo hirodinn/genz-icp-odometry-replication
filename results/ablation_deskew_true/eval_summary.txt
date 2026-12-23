@@ -1,0 +1,11 @@
+=== EVALUATION SUMMARY: ablation: deskew=true ===
+PRIMARY FRAME: measurement_tip | GT points: 6 (sparse position-only) | Est poses: 1322 | Path len: 132.68 m
+Extrinsic lever arms: tip=15.36 cm | imu=5.57 cm
+[PRIMARY]   ATE tip   (evo SE(3), no scale): RMSE=0.0524 m, Mean=0.0470 m, Max=0.0706 m
+[SECONDARY] ATE imu   (evo SE(3), no scale): RMSE=0.0648 m, Mean=0.0636 m, Max=0.0829 m
+[SECONDARY] ATE lidar (raw, no offset):      RMSE=0.0656 m, Mean=0.0641 m, Max=0.0859 m
+[PRIMARY]   Local Hilti score (tip):   36.67 {'lt_1cm': 1, 'lt_3cm': 1, 'lt_6cm': 1, 'lt_10cm': 3, 'ge_10cm': 0}
+[SECONDARY] Local Hilti score (imu):   20.00 {'lt_1cm': 0, 'lt_3cm': 0, 'lt_6cm': 3, 'lt_10cm': 3, 'ge_10cm': 0}
+[SECONDARY] Local Hilti score (lidar): 20.00 {'lt_1cm': 0, 'lt_3cm': 0, 'lt_6cm': 3, 'lt_10cm': 3, 'ge_10cm': 0}
+P1 Table IV (p.6) GenZ-ICP official score: 33.33 (1, 1, 1, 1, 2)
+Sparse consecutive RPE (5 pairs, tip): Mean=0.0632 m, RMSE=0.0674 m, Max=0.1002 m

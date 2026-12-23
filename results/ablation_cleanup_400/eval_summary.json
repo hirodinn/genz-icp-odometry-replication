@@ -1,0 +1,202 @@
+{
+  "label": "ablation: map_cleanup_radius=400",
+  "primary_frame": "measurement_tip (per Hilti-Oxford arXiv:2208.09825 Sec. V-B)",
+  "gt_points": 6,
+  "gt_note": "Sparse 6 position-only control points (8 cols t x y z qx qy qz qw; header misleadingly mentions id).",
+  "est_poses": 1322,
+  "est_path_length_m": 127.48139241839147,
+  "lever_arm_lidar_to_tip_m": 0.15360325517384057,
+  "T_lidar_to_tip_translation_m": [
+    0.0,
+    -0.059999999999999984,
+    -0.14139999999999994
+  ],
+  "lever_arm_lidar_to_imu_m": 0.05566958325692765,
+  "T_lidar_to_imu_translation_m": [
+    -0.008549999999999999,
+    -0.0009999999999999998,
+    0.054999999999999986
+  ],
+  "assoc_dt_ms": [
+    41.1834716796875,
+    -39.11113739013672,
+    21.13652229309082,
+    1.9397735595703125,
+    -20.885467529296875,
+    45.85599899291992
+  ],
+  "ate_tip_evo_se3_no_scale_m": {
+    "max": 0.060935,
+    "mean": 0.044562,
+    "median": 0.047122,
+    "min": 0.019076,
+    "rmse": 0.046444,
+    "sse": 0.012942,
+    "std": 0.013084
+  },
+  "ate_tip_per_point_m": [
+    0.06093513720948452,
+    0.04093204546491042,
+    0.05218765059958083,
+    0.050665319482918005,
+    0.019075890937982027,
+    0.04357855154002104
+  ],
+  "hilti_score_local_tip": {
+    "bins": {
+      "lt_1cm": 0,
+      "lt_3cm": 1,
+      "lt_6cm": 4,
+      "lt_10cm": 1,
+      "ge_10cm": 0
+    },
+    "points": 19,
+    "max_points": 60,
+    "score": 31.666666666666664
+  },
+  "ate_imu_evo_se3_no_scale_m": {
+    "max": 0.097285,
+    "mean": 0.061488,
+    "median": 0.06312,
+    "min": 0.032433,
+    "rmse": 0.06601,
+    "sse": 0.026144,
+    "std": 0.024011
+  },
+  "ate_imu_per_point_m": [
+    0.07999490381727563,
+    0.09728458251586995,
+    0.03297852381405791,
+    0.05382117080374538,
+    0.07241820017827781,
+    0.032432962294222184
+  ],
+  "hilti_score_local_imu": {
+    "bins": {
+      "lt_1cm": 0,
+      "lt_3cm": 0,
+      "lt_6cm": 3,
+      "lt_10cm": 3,
+      "ge_10cm": 0
+    },
+    "points": 12,
+    "max_points": 60,
+    "score": 20.0
+  },
+  "ate_lidar_evo_se3_no_scale_m": {
+    "max": 0.100657,
+    "mean": 0.062661,
+    "median": 0.058253,
+    "min": 0.037409,
+    "rmse": 0.066993,
+    "sse": 0.026929,
+    "std": 0.023701
+  },
+  "ate_lidar_per_point_m": [
+    0.08360481471577204,
+    0.10065739944524378,
+    0.03740915762645192,
+    0.048430976618962444,
+    0.06807433937941532,
+    0.03778722082670033
+  ],
+  "hilti_score_local_lidar": {
+    "bins": {
+      "lt_1cm": 0,
+      "lt_3cm": 0,
+      "lt_6cm": 3,
+      "lt_10cm": 2,
+      "ge_10cm": 1
+    },
+    "points": 11,
+    "max_points": 60,
+    "score": 18.333333333333332
+  },
+  "rpe_sparse_consecutive_5pairs_m": {
+    "note": "SPARSE consecutive-pair translation RPE (5 pairs, 18-37 s apart); NOT comparable to dense fixed-delta RPE.",
+    "mean": 0.05372003128953249,
+    "rmse": 0.059717426253883876,
+    "median": 0.04341645700603547,
+    "std": 0.026083121681265618,
+    "min": 0.02941366842961748,
+    "max": 0.09703497757340605,
+    "pairs": [
+      {
+        "pair": "0->1",
+        "dt_s": 37.17586874961853,
+        "gt_segment_m": 31.911111540933348,
+        "rpe_trans_m": 0.09703497757340605
+      },
+      {
+        "pair": "1->2",
+        "dt_s": 28.83626127243042,
+        "gt_segment_m": 19.88716885399958,
+        "rpe_trans_m": 0.02948524690708535
+      },
+      {
+        "pair": "2->3",
+        "dt_s": 23.016544818878174,
+        "gt_segment_m": 20.10305339464937,
+        "rpe_trans_m": 0.04341645700603547
+      },
+      {
+        "pair": "3->4",
+        "dt_s": 21.720173358917236,
+        "gt_segment_m": 16.828508501974433,
+        "rpe_trans_m": 0.06924980653151812
+      },
+      {
+        "pair": "4->5",
+        "dt_s": 18.031107187271118,
+        "gt_segment_m": 14.090254637120278,
+        "rpe_trans_m": 0.02941366842961748
+      }
+    ]
+  },
+  "alignment_tip_to_gt_R": [
+    [
+      0.5920539376834641,
+      -0.8057355161882414,
+      -0.01619916128609232
+    ],
+    [
+      0.805835267619182,
+      0.5921394693422727,
+      -0.0006085295163443511
+    ],
+    [
+      0.01008247661170413,
+      -0.012693573173836173,
+      0.9998685997997213
+    ]
+  ],
+  "alignment_tip_to_gt_t": [
+    958.4628640278645,
+    1028.0345020642903,
+    98.87611863282294
+  ],
+  "alignment_tip_to_gt_q_xyzw": [
+    -0.0033863158989568794,
+    -0.007364303413894887,
+    0.4515736907676265,
+    0.8921970083486968
+  ],
+  "paper_p1_table_iv_p6": {
+    "method": "GenZ-ICP",
+    "bins": {
+      "lt_1cm": 1,
+      "lt_3cm": 1,
+      "lt_6cm": 1,
+      "lt_10cm": 1,
+      "ge_10cm": 2
+    },
+    "score": 33.33,
+    "note": "Official Hilti SLAM Challenge 2022 server evaluation."
+  },
+  "paper_p2_table_ii_p13": {
+    "method": "FAST-LIVO2 (Ours default / w normal)",
+    "rmse_m": 0.067,
+    "rmse_normal_m": 0.059,
+    "note": "Scored on the Hilti official server; NOT directly comparable with local numbers."
+  }
+}
