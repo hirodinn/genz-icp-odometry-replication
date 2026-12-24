@@ -2,27 +2,28 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 17mm, bottom: 17mm, left: 15mm, right: 15mm),
+  margin: (top: 14mm, bottom: 14mm, left: 13.5mm, right: 13.5mm),
   numbering: "1",
   number-align: center + bottom,
   columns: 2,
 )
-#set text(font: ("Liberation Serif", "DejaVu Serif"), size: 9.0pt, lang: "en")
-#set par(justify: true, leading: 0.55em, first-line-indent: 0em)
+#set text(font: ("Liberation Serif", "DejaVu Serif"), size: 8.65pt, lang: "en")
+#set par(justify: true, leading: 0.49em, spacing: 0.55em, first-line-indent: 0em)
 #set heading(numbering: "1.")
 
 #show heading.where(level: 1): it => block(
-  above: 1.0em,
-  below: 0.45em,
-  text(size: 10.4pt, weight: "bold", smallcaps(it))
+  above: 0.85em,
+  below: 0.35em,
+  text(size: 10.0pt, weight: "bold", smallcaps(it))
 )
 #show heading.where(level: 2): it => block(
-  above: 0.72em,
-  below: 0.32em,
-  text(size: 9.3pt, weight: "bold", style: "italic", it)
+  above: 0.6em,
+  below: 0.25em,
+  text(size: 9.0pt, weight: "bold", style: "italic", it)
 )
-#show figure.caption: set text(size: 7.9pt)
-#set table(stroke: 0.45pt + rgb("#888888"), inset: (x: 3.8pt, y: 3.2pt))
+#show figure: set block(above: 0.65em, below: 0.65em)
+#show figure.caption: set text(size: 7.6pt)
+#set table(stroke: 0.45pt + rgb("#888888"), inset: (x: 3.4pt, y: 2.8pt))
 
 // Title block + Abstract spanning both columns at top of page 1 (IEEE style)
 #place(top + center, scope: "parent", float: true, clearance: 1.1em)[
@@ -275,16 +276,14 @@ On Hilti'22 `exp07_long_corridor`—and more broadly on multi-sensor degenerate 
 
 This work successfully replicated GenZ-ICP (`ba0e648`) in ROS 2 Jazzy on Hilti'22 `exp07_long_corridor`, achieving an SE(3)-aligned `measurement_tip` ATE RMSE of `0.0464 m` (max `0.0609 m`), a sparse five-pair RPE RMSE of `0.0597 m`, and a local Hilti-threshold score of `31.67`—closely matching P1's official `33.33` (Table IV, p. 6). The system ran deterministically (`1.0e-9 m` max difference across repeated runs) at real-time 10 Hz (`21.69 ms` mean latency, `96.6 MB` peak RSS). Ablation tests ruled out timestamp interpolation and `map_cleanup_radius`, while exposing how 6-point threshold binning can reward noisier trajectories (`deskew: true`). Finally, the `voxel_size` sensitivity study (Appendix B) identified a narrow operational window (`0.20–0.30 m`), demonstrating why tuning voxel resolution matters critically for pure-LiDAR odometry in indoor corridors.
 
-// References (excluded from 10-page body limit)
-#set page(columns: 1)
 #set heading(numbering: none)
 = References
-#set text(size: 8.6pt)
+#set text(size: 7.9pt)
 #bibliography("references.bib", style: "ieee", title: none)
 
-// Appendix B: Sensitivity Study (excluded from 10-page body limit)
-#pagebreak()
-#set text(size: 9.0pt)
+#set page(columns: 1)
+#set text(size: 9.1pt)
+#set par(leading: 0.56em, spacing: 0.7em)
 #heading(numbering: none)[Appendix B: Parameter Sensitivity Study (`voxel_size`)]
 
 == Setup
