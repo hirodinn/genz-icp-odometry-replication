@@ -122,7 +122,7 @@ For headless Xvfb + `openbox` + visible `xterm` + RViz2 + `ffmpeg` recording (re
 ./scripts/record_xvfb_demo.sh
 ```
 
-Outputs `results/demo_exp07.mp4` (H.264 `1920x1080`, gitignored), `results/rviz_screenshot.png`, and verification frames under `results/video_frames/`. On an interactive GNOME Wayland desktop, press **`Ctrl+Alt+Shift+R`** and run `./scripts/launch_rviz_demo.sh`.
+Outputs `results/demo_exp07.mp4` (H.264 `1920x1080`, included in repo), `results/rviz_screenshot.png`, and verification frames under `results/video_frames/`. On an interactive GNOME Wayland desktop, press **`Ctrl+Alt+Shift+R`** and run `./scripts/launch_rviz_demo.sh`.
 
 ### 8. Recompile the PDF report
 

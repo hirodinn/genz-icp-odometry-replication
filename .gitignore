@@ -18,6 +18,7 @@ results/video_frames/
 *.mcap
 *.zstd
 *.mp4
+!results/demo_exp07.mp4
 *.webm
 *.mkv
 *.avi
